@@ -2,7 +2,7 @@
   "name": "type_lens",
   "package": "type-lens",
   "version": "1.0.0",
-  "title": "مكتبة type_lens — مكتبة type_lens للغة APL للغة APL",
+  "title": "مكتبة type_lens للغة APL",
   "description": "مكتبة type_lens للغة APL. كلمات عربية للغة APL تلف حزمة type_lens.",
   "entry": "type_lens_funcs.py",
   "license": "PSF-2.0",
